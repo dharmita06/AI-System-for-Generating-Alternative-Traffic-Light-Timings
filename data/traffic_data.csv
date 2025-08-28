@@ -1,0 +1,4 @@
+intersection_id,vehicle_count,north_south_ratio,east_west_ratio
+1,100,0.6,0.4
+2,80,0.5,0.5
+3,150,0.7,0.3
